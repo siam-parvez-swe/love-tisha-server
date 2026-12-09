@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: tisha-love-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_URL
+        sync: false
+      - key: EMAIL_PROVIDER
+        value: resend
+      - key: RESEND_API_KEY
+        sync: false
+      - key: RECEIVER_EMAIL
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
+      - key: TRUST_PROXY
+        value: '1'

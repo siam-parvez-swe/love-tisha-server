@@ -1,0 +1,19 @@
+{
+  "name": "tisha-love-server",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/*.test.js",
+    "email:test": "node scripts/send-check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "mongodb": "^6.21.0",
+    "nodemailer": "^7.0.0"
+  }
+}
